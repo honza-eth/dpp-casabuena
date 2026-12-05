@@ -8,7 +8,7 @@
   "uniqueProductIdentifier": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
   "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
   "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
-  "lastUpdate": "2026-12-05T08:35:51Z",
+  "lastUpdate": "2026-12-05T09:04:49Z",
   "contentSpecificationIds": [
     "https://repository.product-passport.ec.europa.eu/core/1.0.0",
     "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
@@ -16,32 +16,20 @@
   ],
   "registrantIdentity": "Casa Buena s.r.o. (IČO 23325151 / EORI CZ23325151 — pending EC Registry UUID)",
   "manufacturerIdentification": {
-    "manufacturerName": "SVOLT Energy Technology (Nanjing) Co., Ltd."
+    "manufacturerName": "CATL (Contemporary Amperex Technology Co., Ltd.)"
   },
-  "manufacturerPostalAddress": "No. 99 Xinhuai Avenue, Lishui Economic Development Zone, Nanjing, Jiangsu, China",
   "manufacturerContactDetails": {
-    "manufacturerWebsite": "https://www.svolt.cn",
+    "manufacturerWebsite": "https://www.casabuena.cz",
     "manufacturerEmail": "mailto:jan@casabuena.cz"
   },
   "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
   "batteryIdentification": {
-    "modelIdentifier": "PE377114B"
+    "serialNumber": "001PBCV400000LF720100179"
   },
-  "batteryWeight": {
-    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
-    "value": 342
-  },
-  "batteryCapacity": {
-    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
-    "value": 114
-  },
+  "manufacturingDate": "2025-07",
   "batteryChemistry": [
-    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonNMC"
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonLFP"
   ],
-  "nominalVoltage": {
-    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
-    "value": 377.4
-  },
   "wasteBatteryPreventionManagementInfo": {
     "endUserRoleInWastePrevention": {
       "cs-CZ": "Prodlužujte životnost baterie dodržováním provozních pokynů vozidla, vyvarováním se mechanického poškození podvozku, dlouhodobého skladování při 0 % SoC nebo v extrémních teplotách a včasným řešením výstrah BMS.",
@@ -72,16 +60,16 @@
       "en-GB": "Authorised waste EV battery treatment and recycling operators contracted via ECOBAT s.r.o."
     },
     "wasteBatterySafetyInstructions": {
-      "cs-CZ": "Vysoké napětí 377,4 V DC (43,2 kWh, 342 kg, Li-ion NMC). Manipulaci smí provádět výhradně kvalifikovaný HV technik. Poškozenou baterii izolujte ve větraném nehořlavém venkovním prostoru a přepravujte dle ADR.",
-      "en-GB": "High voltage 377.4 V DC (43.2 kWh, 342 kg, Li-ion NMC). Handling permitted only by qualified HV personnel. Isolate damaged packs outdoors in a ventilated non-flammable area and transport under ADR."
+      "cs-CZ": "Vysoké napětí ~442 V DC (133S LiFePO4 / LFP trakční baterie, PackCode 001PBCV400000LF720100179). Manipulaci smí provádět výhradně kvalifikovaný HV technik. Poškozenou baterii izolujte ve větraném nehořlavém venkovním prostoru a přepravujte dle ADR.",
+      "en-GB": "High voltage ~442 V DC (133S LiFePO4 / LFP traction pack, PackCode 001PBCV400000LF720100179). Handling permitted only by qualified HV personnel. Isolate damaged packs outdoors in a ventilated non-flammable area and transport under ADR."
     },
     "batteryLabelSymbolMeaning": {
       "cs-CZ": "Přeškrtnutá pojízdná popelnice = povinný tříděný sběr; CE = shoda s právem EU po dokončení posouzení; QR = přístup k digitálnímu bateriovému pasu.",
       "en-GB": "Crossed-out wheeled bin = mandatory separate collection; CE = EU conformity after assessment; QR = access to digital battery passport."
     },
     "batterySubstancesImpact": {
-      "cs-CZ": "Obsahuje sloučeniny lithia, přechodných kovů (NMC) a organický elektrolyt. Neodborná likvidace nebo poškození může uvolnit toxické/hořlavé látky do půdy, vody a ovzduší; přesné složení bude doplněno po laboratorní analýze.",
-      "en-GB": "Contains lithium compounds, transition metals (NMC) and organic electrolyte. Improper disposal or damage may release hazardous/flammable substances into soil, water and air; exact composition to be appended after laboratory analysis."
+      "cs-CZ": "Obsahuje sloučeniny lithia a fosforečnanu železnatého (LFP / LiFePO4) a organický elektrolyt. Neodborná likvidace nebo poškození může uvolnit nebezpečné/hořlavé látky do půdy, vody a ovzduší; přesné složení bude doplněno po laboratorní analýze.",
+      "en-GB": "Contains lithium iron phosphate (LFP / LiFePO4) active materials and organic electrolyte. Improper disposal or damage may release hazardous/flammable substances into soil, water and air; exact composition to be appended after laboratory analysis."
     }
   }
 }
