@@ -1,0 +1,87 @@
+{
+  "@context": [
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0/contexts/core-context.jsonld",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0/contexts/batteries-context.jsonld",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0/contexts/evb-context.jsonld"
+  ],
+  "digitalProductPassportId": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
+  "uniqueProductIdentifier": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
+  "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
+  "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
+  "lastUpdate": "2026-12-05T08:35:51Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "registrantIdentity": "Casa Buena s.r.o. (IČO 23325151 / EORI CZ23325151 — pending EC Registry UUID)",
+  "manufacturerIdentification": {
+    "manufacturerName": "SVOLT Energy Technology (Nanjing) Co., Ltd."
+  },
+  "manufacturerPostalAddress": "No. 99 Xinhuai Avenue, Lishui Economic Development Zone, Nanjing, Jiangsu, China",
+  "manufacturerContactDetails": {
+    "manufacturerWebsite": "https://www.svolt.cn",
+    "manufacturerEmail": "mailto:jan@casabuena.cz"
+  },
+  "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
+  "batteryIdentification": {
+    "modelIdentifier": "PE377114B"
+  },
+  "batteryWeight": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
+    "value": 342
+  },
+  "batteryCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 114
+  },
+  "batteryChemistry": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonNMC"
+  ],
+  "nominalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 377.4
+  },
+  "wasteBatteryPreventionManagementInfo": {
+    "endUserRoleInWastePrevention": {
+      "cs-CZ": "Prodlužujte životnost baterie dodržováním provozních pokynů vozidla, vyvarováním se mechanického poškození podvozku, dlouhodobého skladování při 0 % SoC nebo v extrémních teplotách a včasným řešením výstrah BMS.",
+      "en-GB": "Extend battery life by following vehicle operating instructions, avoiding mechanical underbody damage and prolonged storage at 0% SoC or extreme temperatures, and addressing BMS alerts promptly."
+    },
+    "endUserRoleInSeparateCollection": {
+      "cs-CZ": "Odpadní EV trakční baterie nesmí být odstraňována jako netříděný komunální odpad a nesmí být demontována nekvalifikovanou osobou. Odevzdejte ji prostřednictvím oprávněného servisu nebo kolektivního systému ECOBAT.",
+      "en-GB": "Waste EV traction batteries must not be disposed of as unsorted municipal waste and must not be dismantled by unqualified persons. Return via an authorised workshop or the ECOBAT collective scheme."
+    },
+    "separateCollectionPoints": {
+      "cs-CZ": "https://www.ecobat.cz/ (kolektivní systém ECOBAT s.r.o., smlouva Casa Buena s.r.o. ze dne 8. 10. 2026)",
+      "en-GB": "https://www.ecobat.cz/ (ECOBAT s.r.o. collective compliance scheme, Casa Buena s.r.o. contract dated 2026-10-08)"
+    },
+    "takeBackCollectionPoints": {
+      "cs-CZ": "Casa Buena s.r.o., Partyzánské nám. 1738/3, 702 00 Ostrava, e-mail jan@casabuena.cz, tel. +420 608 616 685 (bezplatný zpětný odběr v síti ECOBAT).",
+      "en-GB": "Casa Buena s.r.o., Partyzánské nám. 1738/3, 702 00 Ostrava, CZ, jan@casabuena.cz, +420 608 616 685 (free take-back via ECOBAT network)."
+    },
+    "preparationForReuseFacilities": {
+      "cs-CZ": "Oprávněná zařízení smluvně zapojená v kolektivním systému ECOBAT s.r.o. (https://www.ecobat.cz/).",
+      "en-GB": "Authorised facilities contracted under the ECOBAT s.r.o. collective scheme (https://www.ecobat.cz/)."
+    },
+    "preparationForRepurposingFacilities": {
+      "cs-CZ": "Oprávněná zařízení pro přípravu k opětovnému použití a změně účelu v síti ECOBAT s.r.o.",
+      "en-GB": "Authorised preparation-for-reuse and repurposing facilities within the ECOBAT s.r.o. network."
+    },
+    "wasteBatteryTreatmentFacilities": {
+      "cs-CZ": "Oprávnění zpracovatelé odpadních EV baterií zapojení do kolektivního systému ECOBAT s.r.o.",
+      "en-GB": "Authorised waste EV battery treatment and recycling operators contracted via ECOBAT s.r.o."
+    },
+    "wasteBatterySafetyInstructions": {
+      "cs-CZ": "Vysoké napětí 377,4 V DC (43,2 kWh, 342 kg, Li-ion NMC). Manipulaci smí provádět výhradně kvalifikovaný HV technik. Poškozenou baterii izolujte ve větraném nehořlavém venkovním prostoru a přepravujte dle ADR.",
+      "en-GB": "High voltage 377.4 V DC (43.2 kWh, 342 kg, Li-ion NMC). Handling permitted only by qualified HV personnel. Isolate damaged packs outdoors in a ventilated non-flammable area and transport under ADR."
+    },
+    "batteryLabelSymbolMeaning": {
+      "cs-CZ": "Přeškrtnutá pojízdná popelnice = povinný tříděný sběr; CE = shoda s právem EU po dokončení posouzení; QR = přístup k digitálnímu bateriovému pasu.",
+      "en-GB": "Crossed-out wheeled bin = mandatory separate collection; CE = EU conformity after assessment; QR = access to digital battery passport."
+    },
+    "batterySubstancesImpact": {
+      "cs-CZ": "Obsahuje sloučeniny lithia, přechodných kovů (NMC) a organický elektrolyt. Neodborná likvidace nebo poškození může uvolnit toxické/hořlavé látky do půdy, vody a ovzduší; přesné složení bude doplněno po laboratorní analýze.",
+      "en-GB": "Contains lithium compounds, transition metals (NMC) and organic electrolyte. Improper disposal or damage may release hazardous/flammable substances into soil, water and air; exact composition to be appended after laboratory analysis."
+    }
+  }
+}
