@@ -1,10 +1,10 @@
 {
   "schema": "casa-buena-dpp-integrity-manifest/1.0",
-  "generatedAt": "2026-12-08T17:47:26Z",
+  "generatedAt": "2026-12-08T17:55:58Z",
   "upi": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
   "vin": "LDP95E96XSE254117",
   "batteryModel": "PE377114B",
-  "fileCount": 145,
+  "fileCount": 151,
   "files": [
     {
       "path": "OPERATOR_RUNBOOK.md",
@@ -22,6 +22,11 @@
       "sha256": "ba361a5d10a5013905db9dac6961f9d7bfd4485a65ba435edc78eec124da62d0"
     },
     {
+      "path": "eu-declaration-of-conformity/EU_DoC_CATL_LFP_133S_AnnexIX_UNSIGNED_DRAFT.md",
+      "sizeBytes": 2369,
+      "sha256": "d984588df31e0d63ee447e879eaff8d79d917a874d97b6e3ae804bbb551d7b0f"
+    },
+    {
       "path": "eu-declaration-of-conformity/EU_DoC_PE377114B_AnnexIX_UNSIGNED_DRAFT.md",
       "sizeBytes": 4502,
       "sha256": "abe9bb03087c91c8cea1893282f0042356459b531190e04bd8cea8ca2d946aee"
@@ -29,22 +34,22 @@
     {
       "path": "eu-declaration-of-conformity/EU_DoC_PE377114B_AnnexIX_UNSIGNED_DRAFT.pdf",
       "sizeBytes": 68146,
-      "sha256": "94d4823810cb865027f60cec0cdf1fb74268d4f7c73bf2c67dd0cb8b2e24da30"
+      "sha256": "5504095d7b962f2b85951c51721c1bf92c0f459ec4ad43c148e3cfc255a86a74"
     },
     {
       "path": "passport.json",
-      "sizeBytes": 9541,
-      "sha256": "c4cfe80e601a2a0091c5ba76a591f84333dcb5f8b518df5176d9eb6a898d83af"
+      "sizeBytes": 10073,
+      "sha256": "dc021e90d91d91513df351137f96b95cca88a5b6c5d7486996d66a24500710e3"
     },
     {
       "path": "passport.pdf",
-      "sizeBytes": 80142,
-      "sha256": "8699d77816359559a859e26942aff8f96fb1b44bd8b2da999f837b4c05d4f7b2"
+      "sizeBytes": 80786,
+      "sha256": "cf5cc06a6a8db0221700a733bb018bdb36aef736bc027339b93c3a35cc850516"
     },
     {
       "path": "public-passport/index.html",
-      "sizeBytes": 34139,
-      "sha256": "66a7a8d8268bdb514906bd6194eeaed6afb576075e3003229355a44f0c0652a1"
+      "sizeBytes": 35244,
+      "sha256": "8b5811e27a8050fc38dd01689f0873b6633f6f6770f30c0174d27454a693c775"
     },
     {
       "path": "public-passport/server.mjs",
@@ -59,7 +64,7 @@
     {
       "path": "qr-label/qr_label_LDP95E96XSE254117.pdf",
       "sizeBytes": 66750,
-      "sha256": "20682ec314e8fbc008b3c4be090adce9163040fb51a7074475a139db5faace1d"
+      "sha256": "c6df97e3a769b1566aa5feaffb48346a8f05af9514130f9f21a2bfa5d7a2da4f"
     },
     {
       "path": "qr-label/qr_label_LDP95E96XSE254117.svg",
@@ -138,8 +143,8 @@
     },
     {
       "path": "scripts/build_dpp_bundle.py",
-      "sizeBytes": 62880,
-      "sha256": "316e8c06bebfae3fe30b94dfee6a118a72b29d78b60defa3e059327bad3af0ec"
+      "sizeBytes": 64885,
+      "sha256": "82abf2fec892d2595acb51294da3d51ab841be8e0f9d04b21f18b6718b2fea5d"
     },
     {
       "path": "scripts/elm327_bms_extended_readonly.py",
@@ -155,6 +160,11 @@
       "path": "scripts/macbook_doip_bms_readonly.py",
       "sizeBytes": 7179,
       "sha256": "956fd8daedb1d1394683a212b3d0e69e3f5a8e5b79bd0fa667f52b8ad70c3bc8"
+    },
+    {
+      "path": "scripts/measure_pack_dcir_and_energy_readonly.py",
+      "sizeBytes": 7097,
+      "sha256": "9cc52128209b45f32b4f4395a68f8e7b03803289a7bddc38ef0c7d72dfd5e371"
     },
     {
       "path": "scripts/probe_car_bms_adb.sh",
@@ -177,9 +187,29 @@
       "sha256": "5627261c4310ca46d5b750288a24134a4117d0b44f605550349e309c4d860c3a"
     },
     {
+      "path": "technical-file/INDIVIDUAL_NONDESTRUCTIVE_TEST_PROTOCOL_254117.md",
+      "sizeBytes": 3050,
+      "sha256": "0ce7c343a1ba26757e1827f6b3699d8c81c029587cd97aeecea38912a7b1fa4c"
+    },
+    {
       "path": "technical-file/MODEL_DOSSIER_PE377114B.md",
       "sizeBytes": 6144,
       "sha256": "6ee33563f912f2f19a0ecb13d927e4babb1a313ab5b9934b90665315e8c0ced1"
+    },
+    {
+      "path": "technical-file/RES1_DISMANTLING_GUIDE_133S_LFP.md",
+      "sizeBytes": 2896,
+      "sha256": "f1d341856425fd6efda055e87140a7fe5d7b436cba5c129fc8e535bf4b5b4e85"
+    },
+    {
+      "path": "technical-file/RES1_SAFETY_MEASURES_LFP_133S.md",
+      "sizeBytes": 3306,
+      "sha256": "cc6a4101419b6fd8cd0025fe711ecfb8ea372fbca955318faa79df4ac32406a0"
+    },
+    {
+      "path": "technical-file/RES1_SPARE_PARTS_AND_COMPONENTS_H77A.md",
+      "sizeBytes": 3046,
+      "sha256": "20e1b9b121923773756a343fa44641a9c72a0e40b445c4ed51694a18bb44f1a5"
     },
     {
       "path": "technical-file/SUPPLIER_DOC_REQUEST_MARKO.md",
@@ -204,7 +234,7 @@
     {
       "path": "test-reports-and-evidence/EVIDENCE_INDEX.md",
       "sizeBytes": 4476,
-      "sha256": "134be154607a03300dc72f34a8b289e356eb7df283aac1903fc2b7462f377472"
+      "sha256": "3fd0ba95bd2f315ea6e413c3ec9862fe93b5dc51e8ab0acff69306fd4ba2cf0b"
     },
     {
       "path": "test-reports-and-evidence/bms-captures/2026-12-05_elm327_bms_complete_decoded.json",
@@ -678,8 +708,8 @@
     },
     {
       "path": "test-reports-and-evidence/field_status_matrix.json",
-      "sizeBytes": 42597,
-      "sha256": "5b549e8b29b8160b462111c16e4ab9657b146f6402d20c4b44e5654a6fb80ea6"
+      "sizeBytes": 44032,
+      "sha256": "f45c4060e2db52477e9aecb065107c2028d3ff445b8edbd4323a28353c2733a4"
     },
     {
       "path": "test-reports-and-evidence/primary-sources/2025-07-12 - Voyah Free Plus - čínský výrobní a CCC certifikát - VIN LDP95E96XSE254117.pdf",
@@ -713,8 +743,8 @@
     },
     {
       "path": "views/pub.json",
-      "sizeBytes": 5936,
-      "sha256": "a96ee1d5c3a35b3d39d03116ddcec622665e7390e0fae279cf60bca9a7877ded"
+      "sizeBytes": 6460,
+      "sha256": "3580085e129e76622905fab18af6fafdc8df624750361d1239ba69d08c5fa401"
     },
     {
       "path": "views/res1.json",
