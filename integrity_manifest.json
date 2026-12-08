@@ -1,10 +1,10 @@
 {
   "schema": "casa-buena-dpp-integrity-manifest/1.0",
-  "generatedAt": "2026-12-05T09:04:49Z",
+  "generatedAt": "2026-12-08T17:47:26Z",
   "upi": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
   "vin": "LDP95E96XSE254117",
   "batteryModel": "PE377114B",
-  "fileCount": 137,
+  "fileCount": 145,
   "files": [
     {
       "path": "OPERATOR_RUNBOOK.md",
@@ -29,22 +29,22 @@
     {
       "path": "eu-declaration-of-conformity/EU_DoC_PE377114B_AnnexIX_UNSIGNED_DRAFT.pdf",
       "sizeBytes": 68146,
-      "sha256": "eccdf989cfeae9aad95bf1f87706b27d0c8dd0c253f5e29ed9f47e0cfd80154f"
+      "sha256": "94d4823810cb865027f60cec0cdf1fb74268d4f7c73bf2c67dd0cb8b2e24da30"
     },
     {
       "path": "passport.json",
-      "sizeBytes": 9525,
-      "sha256": "c312c7633010ec4014011cb607ff78863017bf7582dd4ca225ef5f4a0be78f4f"
+      "sizeBytes": 9541,
+      "sha256": "c4cfe80e601a2a0091c5ba76a591f84333dcb5f8b518df5176d9eb6a898d83af"
     },
     {
       "path": "passport.pdf",
-      "sizeBytes": 80069,
-      "sha256": "d3244133bcf70bfc26d72a778899ee9be949565cbe356a0c2e28969cf98326c4"
+      "sizeBytes": 80142,
+      "sha256": "8699d77816359559a859e26942aff8f96fb1b44bd8b2da999f837b4c05d4f7b2"
     },
     {
       "path": "public-passport/index.html",
-      "sizeBytes": 33993,
-      "sha256": "621f01ab326f547721c71141a1fc5e8cf8c622ef50ceb61670f2060be2b00f9f"
+      "sizeBytes": 34139,
+      "sha256": "66a7a8d8268bdb514906bd6194eeaed6afb576075e3003229355a44f0c0652a1"
     },
     {
       "path": "public-passport/server.mjs",
@@ -59,7 +59,7 @@
     {
       "path": "qr-label/qr_label_LDP95E96XSE254117.pdf",
       "sizeBytes": 66750,
-      "sha256": "f2e87a12a8ca8d04ef85b9a0ce1c8850bfcf54d50734d04fe324ae310de6ce34"
+      "sha256": "20682ec314e8fbc008b3c4be090adce9163040fb51a7074475a139db5faace1d"
     },
     {
       "path": "qr-label/qr_label_LDP95E96XSE254117.svg",
@@ -68,8 +68,48 @@
     },
     {
       "path": "registry-registration/REGISTRY_ONBOARDING_PACKET.md",
-      "sizeBytes": 5136,
-      "sha256": "d93223067b649e049b91ef2cf8c16f1eba179a96020e0a46a287ffffc0038de6"
+      "sizeBytes": 5286,
+      "sha256": "392a6d004cc46311b243d4416687ee150a9f7775107eb998de80ba602f632899"
+    },
+    {
+      "path": "registry-registration/postsignum-forms/Casa_Buena_PostSignum_Seznam_Zadatelu_PREFILLED.pdf",
+      "sizeBytes": 245423,
+      "sha256": "7f91c09b6b3684d88dc2c1c7dd051c1f83298c947bc04bb3d5e924456ed40b4f"
+    },
+    {
+      "path": "registry-registration/postsignum-forms/Casa_Buena_PostSignum_Smlouva_PO_PREFILLED.pdf",
+      "sizeBytes": 343479,
+      "sha256": "b62d2652f30f883438af6d0606f941e33c16f6f13ad9409ea5f8572dfeb14fbe"
+    },
+    {
+      "path": "registry-registration/postsignum-forms/PO_PFO_crt_nove_udaje.pdf",
+      "sizeBytes": 190114,
+      "sha256": "a98ebbbb714a2cb06fdbb3839fe4824d0713fc9dd1296150c1ad1a3c123b41e2"
+    },
+    {
+      "path": "registry-registration/postsignum-forms/PO_PFO_smlouva.pdf",
+      "sizeBytes": 256342,
+      "sha256": "d81984f5bdc5085ebc0cd2fc5d48c6f86ed1c4c9786b3942a3dd0cf90280f43e"
+    },
+    {
+      "path": "registry-registration/postsignum-forms/seznam_dokladu_pr_osoby.pdf",
+      "sizeBytes": 181572,
+      "sha256": "3a3d9ba90c69c760688bbcbe1166cf6a366e92bf6a4151e948cf06be350c174e"
+    },
+    {
+      "path": "registry-registration/proof_of_registration/2026-12-08_EC_DPP_Declaration_Sealed_CasaBuena.pdf",
+      "sizeBytes": 244063,
+      "sha256": "892944471d3e1d3515beac17a832ca756771b9954028440c5c285ec3d59724cd"
+    },
+    {
+      "path": "registry-registration/proof_of_registration/2026-12-08_EC_DPP_Live_Submission_Test.json",
+      "sizeBytes": 852,
+      "sha256": "5ffff0b0af0ddc8effc420b7d115dfc0162921cf897c1bdd04ef626ca19766a1"
+    },
+    {
+      "path": "registry-registration/proof_of_registration/2026-12-08_EC_DPP_Organisation_Verification_Proof.json",
+      "sizeBytes": 941,
+      "sha256": "5a078589889d030bad456a099215a264bf5a02c4a887169332c179abdca5f292"
     },
     {
       "path": "registry-registration/proof_of_registration/README.md",
@@ -93,13 +133,13 @@
     },
     {
       "path": "scripts/bms_capture_to_dpp.py",
-      "sizeBytes": 14913,
-      "sha256": "528d18e4ed04c3fbd9e400bab349f37f47c14d9962b1d63fa6b992087816be03"
+      "sizeBytes": 14918,
+      "sha256": "173fcd6b8292d6aa36cdaf11e0a95de8a90806806611887caa920cde93efe4db"
     },
     {
       "path": "scripts/build_dpp_bundle.py",
-      "sizeBytes": 61693,
-      "sha256": "c617cb66c79f14fcfaa97d9e6b2914d770fce56049e5c15541950f4dcf06f19b"
+      "sizeBytes": 62880,
+      "sha256": "316e8c06bebfae3fe30b94dfee6a118a72b29d78b60defa3e059327bad3af0ec"
     },
     {
       "path": "scripts/elm327_bms_extended_readonly.py",
@@ -164,12 +204,12 @@
     {
       "path": "test-reports-and-evidence/EVIDENCE_INDEX.md",
       "sizeBytes": 4476,
-      "sha256": "3a02ec3265ad41e3e8de31af62deaf8d2748665db21a877e49d0bbf595ceb15b"
+      "sha256": "134be154607a03300dc72f34a8b289e356eb7df283aac1903fc2b7462f377472"
     },
     {
       "path": "test-reports-and-evidence/bms-captures/2026-12-05_elm327_bms_complete_decoded.json",
-      "sizeBytes": 4048,
-      "sha256": "ad64216b0158a2a598fc549adc921d535e8517f7c403f5342b8d0a295742945b"
+      "sizeBytes": 4047,
+      "sha256": "8940ecc463f4a5b5b185e8539749e58b9a88146bfca72a5a579e3f020564f818"
     },
     {
       "path": "test-reports-and-evidence/bms-captures/2026-12-05_elm327_bms_decoded.json",
@@ -638,8 +678,8 @@
     },
     {
       "path": "test-reports-and-evidence/field_status_matrix.json",
-      "sizeBytes": 42473,
-      "sha256": "2c3fbfa6a73a3bcb3e8e6f8d83288a2dd955454fc0e8595229184f89bc81e7a9"
+      "sizeBytes": 42597,
+      "sha256": "5b549e8b29b8160b462111c16e4ab9657b146f6402d20c4b44e5654a6fb80ea6"
     },
     {
       "path": "test-reports-and-evidence/primary-sources/2025-07-12 - Voyah Free Plus - čínský výrobní a CCC certifikát - VIN LDP95E96XSE254117.pdf",
@@ -673,8 +713,8 @@
     },
     {
       "path": "views/pub.json",
-      "sizeBytes": 5976,
-      "sha256": "672395fa945a84fbe51fab316ee2979555e5949ab83c3981ece22fc61ca6517f"
+      "sizeBytes": 5936,
+      "sha256": "a96ee1d5c3a35b3d39d03116ddcec622665e7390e0fae279cf60bca9a7877ded"
     },
     {
       "path": "views/res1.json",

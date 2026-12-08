@@ -8,18 +8,17 @@
   "uniqueProductIdentifier": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
   "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
   "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
-  "lastUpdate": "2026-12-05T09:04:49Z",
+  "lastUpdate": "2026-12-08T17:47:26Z",
   "contentSpecificationIds": [
     "https://repository.product-passport.ec.europa.eu/core/1.0.0",
     "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
     "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
   ],
-  "registrantIdentity": "Casa Buena s.r.o. (IČO 23325151 / EORI CZ23325151 — pending EC Registry UUID)",
+  "registrantIdentity": "Casa buena s.r.o. (NTRCZ-23325151 / EORI CZ23325151 — VERIFIED in EU DPP Registry 2026-12-08)",
   "manufacturerIdentification": {
     "manufacturerName": "CATL (Contemporary Amperex Technology Co., Ltd.)"
   },
   "manufacturerContactDetails": {
-    "manufacturerWebsite": "https://www.casabuena.cz",
     "manufacturerEmail": "mailto:jan@casabuena.cz"
   },
   "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
