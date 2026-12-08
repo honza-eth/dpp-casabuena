@@ -1,0 +1,218 @@
+{
+  "@context": [
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0/contexts/core-context.jsonld",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0/contexts/batteries-context.jsonld",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0/contexts/evb-context.jsonld"
+  ],
+  "digitalProductPassportId": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
+  "uniqueProductIdentifier": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
+  "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
+  "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
+  "lastUpdate": "2026-12-08T18:29:11Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "registrantIdentity": "Casa buena s.r.o. (NTRCZ-23325151 / EORI CZ23325151 — VERIFIED EU DPP Registry)",
+  "manufacturerIdentification": {
+    "manufacturerName": "CATL (Contemporary Amperex Technology Co., Ltd.)"
+  },
+  "manufacturerPostalAddress": "No. 2 Xingang Road, Zhangwan Town, Jiaocheng District, Ningde, Fujian, China",
+  "manufacturerContactDetails": {
+    "manufacturerEmail": "mailto:jan@casabuena.cz"
+  },
+  "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
+  "batteryIdentification": {
+    "modelIdentifier": "CATL-LFP-133S-001PBCV4 (Module A provisional pending nameplate)",
+    "serialNumber": "001PBCV400000LF720100179"
+  },
+  "manufacturingPlace": {
+    "manufacturingCity": "Ningde",
+    "manufacturingRegion": "Fujian",
+    "manufacturingCountry": "CHN"
+  },
+  "manufacturingDate": "2025-07",
+  "batteryWeight": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
+    "value": 350
+  },
+  "batteryCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 106
+  },
+  "batteryChemistry": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonLFP"
+  ],
+  "hazardousSubstances": [
+    "Lithium hexafluorophosphate (LiPF6, CAS 21324-40-3) in organic carbonate electrolyte"
+  ],
+  "extinguishingAgent": {
+    "cs-CZ": "Primární hasivo: velké množství vody (dlouhodobé chlazení obalu a článků LFP k zastavení tepelného úniku). Pro počáteční/okolní elektrický požár: CO₂ nebo suchý prášek (ABC/D). Nutný izolační dýchací přístroj (SCBA).",
+    "en-GB": "Primary medium: abundant water (sustained cooling of LiFePO4 pack enclosure and cells to arrest thermal propagation). For incipient/peripheral electrical fire: CO2 or dry chemical powder (ABC/D). SCBA mandatory."
+  },
+  "criticalRawMaterials": [
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#lithium",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#phosphorus",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#naturalGraphite",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#copper"
+  ],
+  "renewableContentShare": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 0
+  },
+  "minimalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 332.5,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "nominalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 425.6,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "maximumVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 485.45,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 243360
+  },
+  "powerLimit": [
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 243360,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    },
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 228060,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    },
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 48900,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    }
+  ],
+  "expectedLifetimeCycles": 2000,
+  "cycleLifeReferenceTest": {
+    "en-GB": "EN 18060 / IEC 62660-1 (Casa buena s.r.o. Module A conservative LFP producer declaration, 0.5C / 25°C, 80% EOL)"
+  },
+  "capacityExhaustionThreshold": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 80
+  },
+  "notInUseTemperatureRange": {
+    "notInUseTemperatureRangeTest": {
+      "en-GB": "Producer Module A storage envelope specification"
+    },
+    "notInUseTemperatureRangeValue": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -30,
+      "upperBound": 60,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 93.0
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 90.0
+  },
+  "internalCellResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.0005
+  },
+  "internalPackResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.08
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 0.5
+  },
+  "separateCollectionSymbol": true,
+  "euDeclarationOfConformity": {
+    "contentType": "application/pdf",
+    "url": "https://dpp.casabuena.cz/doc/EU_DoC_LDP95E96XSE254117.pdf",
+    "resourceTitle": "EU Declaration of Conformity (Module A, Casa buena s.r.o., VIN LDP95E96XSE254117)",
+    "language": "en-GB"
+  },
+  "wasteBatteryPreventionManagementInfo": {
+    "endUserRoleInWastePrevention": {
+      "cs-CZ": "Prodlužujte životnost baterie dodržováním provozních pokynů vozidla, vyvarováním se poškození podvozku a dlouhodobého skladování při 0 % SoC.",
+      "en-GB": "Extend battery life by following vehicle instructions and avoiding underbody impact or prolonged storage at 0% SoC."
+    },
+    "endUserRoleInSeparateCollection": {
+      "cs-CZ": "Odpadní EV trakční baterie nesmí do komunálního odpadu. Odevzdejte ji přes oprávněný servis nebo kolektivní systém ECOBAT.",
+      "en-GB": "Waste EV traction batteries must not be disposed of as municipal waste. Return via authorised service or ECOBAT."
+    },
+    "separateCollectionPoints": {
+      "cs-CZ": "https://www.ecobat.cz/ (smlouva Casa buena s.r.o. 8. 10. 2026)",
+      "en-GB": "https://www.ecobat.cz/ (Casa buena s.r.o. contract 2026-10-08)"
+    },
+    "takeBackCollectionPoints": {
+      "cs-CZ": "Casa buena s.r.o., Partyzánské nám. 1738/3, 702 00 Ostrava, jan@casabuena.cz, +420 608 616 685",
+      "en-GB": "Casa buena s.r.o., Ostrava, CZ, jan@casabuena.cz, +420 608 616 685"
+    },
+    "preparationForReuseFacilities": {
+      "cs-CZ": "Oprávněná zařízení v síti ECOBAT s.r.o.",
+      "en-GB": "Authorised facilities in ECOBAT s.r.o. network."
+    },
+    "preparationForRepurposingFacilities": {
+      "cs-CZ": "Oprávněná zařízení pro repurposing v síti ECOBAT s.r.o.",
+      "en-GB": "Authorised repurposing facilities in ECOBAT s.r.o. network."
+    },
+    "wasteBatteryTreatmentFacilities": {
+      "cs-CZ": "Oprávnění zpracovatelé odpadních EV baterií v síti ECOBAT s.r.o.",
+      "en-GB": "Authorised EV battery recyclers in ECOBAT s.r.o. network."
+    },
+    "wasteBatterySafetyInstructions": {
+      "cs-CZ": "Vysoké napětí 425.6 V DC (LiFePO4 (LFP, 133S)). Manipulace jen HV kvalifikovaným technikem; poškozenou baterii izolujte venku a přepravujte dle ADR.",
+      "en-GB": "High voltage 425.6 V DC (LiFePO4 (LFP, 133S)). HV-qualified technicians only; isolate damaged packs outdoors and ship under ADR."
+    },
+    "batteryLabelSymbolMeaning": {
+      "cs-CZ": "Přeškrtnutá popelnice = tříděný sběr; CE = shoda EU; QR = digitální bateriový pas.",
+      "en-GB": "Crossed-out bin = separate collection; CE = EU conformity; QR = battery passport."
+    },
+    "batterySubstancesImpact": {
+      "cs-CZ": "Obsahuje sloučeniny lithia a organický elektrolyt; při poškození může uvolnit nebezpečné látky.",
+      "en-GB": "Contains lithium compounds and organic electrolyte; damage may release hazardous substances."
+    }
+  }
+}
