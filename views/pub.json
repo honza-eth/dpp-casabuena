@@ -8,7 +8,7 @@
   "uniqueProductIdentifier": "https://dpp.casabuena.cz/dpp/pe377114b/vin-LDP95E96XSE254117",
   "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
   "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
-  "lastUpdate": "2026-12-08T17:55:58Z",
+  "lastUpdate": "2026-12-08T18:09:34Z",
   "contentSpecificationIds": [
     "https://repository.product-passport.ec.europa.eu/core/1.0.0",
     "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
@@ -33,6 +33,38 @@
     "cs-CZ": "Primární hasivo: velké množství vody (dlouhodobé chlazení obalu a článků LFP k zastavení tepelného úniku). Pro počáteční/okolní elektrický požár: CO₂ nebo suchý prášek (ABC/D). Nutný izolační dýchací přístroj (SCBA).",
     "en-GB": "Primary medium: abundant water (sustained cooling of LiFePO4 pack enclosure and cells to arrest thermal propagation). For incipient/peripheral electrical fire: CO2 or dry chemical powder (ABC/D). SCBA mandatory."
   },
+  "powerLimit": [
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 243360,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    },
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 228060,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    },
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 48900,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 7.0,
+        "upperBound": 7.5,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    }
+  ],
   "wasteBatteryPreventionManagementInfo": {
     "endUserRoleInWastePrevention": {
       "cs-CZ": "Prodlužujte životnost baterie dodržováním provozních pokynů vozidla, vyvarováním se mechanického poškození podvozku, dlouhodobého skladování při 0 % SoC nebo v extrémních teplotách a včasným řešením výstrah BMS.",
